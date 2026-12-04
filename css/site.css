@@ -260,3 +260,6 @@ section[id]{scroll-margin-top:calc(var(--nav) - 8px)}
 .r-logo{width:min(200px,52vw)}
 :root{--nav:108px;--logo:96px}
 @media (max-width:1100px){ :root{--nav:88px;--logo:76px} }
+
+.expo-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:clamp(28px,4vw,44px)}
+@media(max-width:560px){.expo-cta .bt{width:100%}}
